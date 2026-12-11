@@ -6,7 +6,7 @@ services:
       VERSION: "Tiny10"
       RAM_SIZE: "10G"
       CPU_CORES: "4"
-      DISK_SIZE: "64G"
+      DISK_SIZE: "30G"
     cap_add:
       - NET_ADMIN
     ports:
