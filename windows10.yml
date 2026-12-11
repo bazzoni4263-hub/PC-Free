@@ -3,9 +3,10 @@ services:
     image: dockurr/windows
     container_name: windows
     environment:
-      VERSION: "10"
+      VERSION: "Tiny10"
       RAM_SIZE: "10G"
       CPU_CORES: "4"
+      DISK_SIZE: "64G"
     cap_add:
       - NET_ADMIN
     ports:
